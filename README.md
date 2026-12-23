@@ -9,7 +9,7 @@
 - ᯓ★ currently learning: <em>HTML, CSS</em>
 - currently working on ≫ my personal e-portfolio
 
-<p align="center">𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞</p>
+<p align="left">𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 </p>
 
 <h3>⛏ tools</h3>
 
@@ -24,8 +24,10 @@
 
 <h3 align="right">stats ᝰ.ᐟ<h3> 
 <img align="right" width="280" src="https://github-stats-extended.vercel.app/api?username=iman-mz&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark" alt="GitHub stats" />
-
 <img align="right" width="280" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iman-mz&layout=compact&theme=dark" alt="Most used languages" />
+⠀⠀⠀zᶻ
+<br>
+≽₍^_ ‸ _ ^₎≼⟆
 
 <br clear="right" />
 
