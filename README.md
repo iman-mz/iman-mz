@@ -1,4 +1,4 @@
-# hi, i'm iman ^^
+<h1 align="center">hi, i'm iman °❀⋆</h1>
 <h3 align="left">⋆ welcome to my profile !</h3>
 
 <img align="right" width="200" src="cat.gif" alt="cat gif" />
@@ -9,7 +9,7 @@
 - ᯓ★ currently learning: <em>HTML, CSS</em>
 - currently working on ≫ my personal e-portfolio
 
-
+<p align="center">𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞 𓆝 𓆟 𓆞</p>
 
 <h3>⛏ tools</h3>
 
