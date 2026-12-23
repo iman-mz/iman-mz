@@ -1,5 +1,5 @@
 # hi, i'm iman ^^
-<h3 align="right">⋆ welcome to my profile !</h3>
+<h3 align="left">⋆ welcome to my profile !</h3>
 
 <img align="right" width="200" src="cat.gif" alt="cat gif" />
 
@@ -11,7 +11,7 @@
 
 
 
-<h3>tools ⚒</h3>
+<h3>⛏ tools</h3>
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5" />
