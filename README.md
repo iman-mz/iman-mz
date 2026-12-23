@@ -1,33 +1,37 @@
 # hi, i'm iman ^^
 
-<img align="right" width="150" src="cat.gif" alt="cat gif" />
-<h3 align="right"><strong>⋆ welcome to my profile !</strong></h3>
+<img align="right" width="200" src="cat.gif" alt="cat gif" />
+<h3 align="right">⋆ welcome to my profile !</h3>
 
 - i'm currently a first-year computer science (data engineering) student in UTM
-- ✿ i'm actively practicing *Python, C++ and Jupyter Notebooks !*
-- ᯓ★ currently learning: *HTML, CSS*
-- currently working on ⪼ my personal e-portfolio 
+- ✿ i'm actively practicing <em>Python, C++ and Jupyter Notebooks !</em>
+- ᯓ★ currently learning: <em>HTML, CSS</em>
+- currently working on ≫ my personal e-portfolio
 
-<h2 align="center">𓆝 𓆟 𓆞 𓆝 𓆟 𓆝 𓆟 𓆞 𓆝 𓆟 𓆝 𓆟 𓆞 𓆝 𓆟</h2>
+<br clear="right" />
 
-### tools ⚒
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS3" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" alt="C++" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40" alt="Jupyter" />
-</p>
-
-### stats ᝰ.ᐟ
-
-<div align="center">
-
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iman-mz&layout=compact&theme=dark)
-![My stats](https://raw.githubusercontent.com/iman-mz/iman-mz/stats-output/stats.svg)
-
-</div>
+<table>
+  <tr>
+    <th>tools ⚒</th>
+    <th>stats ᝰ.ᐟ</th>
+  </tr>
+  <tr>
+    <td align="left">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML5" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS3" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python" />
+      <br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" alt="C++" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40" alt="Jupyter" />
+    </td>
+    <td align="right">
+      <img width="380" src="https://github-stats-extended.vercel.app/api?username=iman-mz&rank_icon=github&hide_title=true&show_icons=true&include_all_commits=true&theme=dark" alt="GitHub stats" />
+      <br>
+      <img width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iman-mz&layout=compact&theme=dark" alt="Most used languages" />
+    </td>
+  </tr>
+</table>
 
 ### meet me in . . 🌐︎
 
